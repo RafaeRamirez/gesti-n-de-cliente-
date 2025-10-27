@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionDeClientes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a07db85ee9eefafb23daf0cdd50799b13063c52")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1ad6658eebc43b5e8d9d154403548c5e4b2f60a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionDeClientes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionDeClientes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\bin\Debug\net9.0\GestionDeClientes.exe
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\bin\Debug\net9.0\GestionDeClientes.deps.json
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\bin\Debug\net9.0\GestionDeClientes.runtimeconfig.json
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\bin\Debug\net9.0\GestionDeClientes.dll
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\bin\Debug\net9.0\GestionDeClientes.pdb
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.AssemblyInfo.cs
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.sourcelink.json
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.dll
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\refint\GestionDeClientes.dll
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.pdb
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\GestionDeClientes.genruntimeconfig.cache
+C:\Users\User\Desktop\gesti-n-de-cliente-\GestionDeClientes\obj\Debug\net9.0\ref\GestionDeClientes.dll
